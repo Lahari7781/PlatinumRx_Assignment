@@ -66,6 +66,12 @@ Data_Analyst_Assignment/
 ---
 
 ## 📊 Excel (Spreadsheet Analysis)
+## 📊 Spreadsheet Link
+
+Google Sheets:(Link)
+https://docs.google.com/spreadsheets/d/1xhOXdhwlVAx_oAPrXRT6d7q9HRY61VS7Ug8KHciS36w/edit?usp=sharing
+
+Note: Excel file is also available in the repository.
 
 ### 🔹 Ticket Analysis
 
